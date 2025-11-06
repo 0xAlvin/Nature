@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Amphibians</string>
+    <string name="splashtitle">Amphibian</string>
+    <string name="splashdescription">Explore the fascinating world of amphibians, from colorful frogs to elusive salamanders. Discover their unique characteristics, habitats, and conservation status.</string>
+    <string name="explorebtntext">Explore</string>
+    <string name="hometitle">Amphibian guide</string>
+    <string name="search_screen_title">Discover</string>
+    <string name="favourites_title">Favourites</string>
+    <string name="search_hint">Search for Amphibian</string>
+</resources>
